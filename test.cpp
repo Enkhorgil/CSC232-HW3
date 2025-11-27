@@ -69,7 +69,7 @@ int main()
       cout << doubleTable[count] << " ";
    cout << endl;
 
-   cout << "Adding elements using push back" << endl;
+   cout << "Adding elements using pushBACK" << endl;
    intTable.push_back(30);
    doubleTable.push_back(30.5);
    cout << "intTable after push back: ";
